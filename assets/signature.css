@@ -1,0 +1,4 @@
+.signature{width:fit-content;text-decoration:none;color:var(--ink);font-family:Brush Script MT,Segoe Script,cursive;font-size:clamp(29px,2.9vw,44px);font-weight:600;letter-spacing:-.07em;transform:rotate(-5deg);white-space:nowrap}
+.signature span{color:var(--accent-yellow-strong);font-family:Georgia,serif;font-size:.57em;margin-left:8px}
+@media(max-width:1100px){.signature{font-size:29px}}
+@media(max-width:360px){.signature{font-size:25px}}
