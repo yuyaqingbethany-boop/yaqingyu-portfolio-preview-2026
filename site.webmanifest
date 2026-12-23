@@ -1,0 +1,14 @@
+{
+  "name": "Bethany Yu",
+  "short_name": "Bethany Yu",
+  "description": "Yaqing (Bethany) Yu’s portfolio",
+  "start_url": "./#/",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#fcfaf5",
+  "background_color": "#fcfaf5",
+  "icons": [
+    {"src":"assets/icons/bethany-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"assets/icons/bethany-512.png","sizes":"512x512","type":"image/png"}
+  ]
+}
